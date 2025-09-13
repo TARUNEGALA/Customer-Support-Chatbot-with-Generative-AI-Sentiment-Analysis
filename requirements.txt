@@ -1,3 +1,6 @@
 gradio
 transformers
 torch
+faiss-cpu
+datasets
+numpy
