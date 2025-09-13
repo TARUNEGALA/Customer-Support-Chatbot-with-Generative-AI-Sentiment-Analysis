@@ -20,7 +20,7 @@ Simple Gradio + Hugging Face sentiment-aware chatbot.
 3. Run:
    - `python app.py`
 
-Open http://127.0.0.1:7860
+Open http://127.0.0.1:7861
 
 ## Notes
 - Uses Hugging Face `distilbert` model by default via `transformers` pipeline.
